@@ -1,1 +1,1 @@
-# `libscarv`: cryptographic software kernels for RISC-V
+# [`scarv/libscarv`](https://github.com/scarv/libscarv) wiki
